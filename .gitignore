@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+.vercel/
+dist/
+
+# Original audio is kept locally; the optimized web version is in assets/.
+/ed-sheeran-perfect.mp3

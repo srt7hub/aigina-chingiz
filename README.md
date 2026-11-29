@@ -1,0 +1,65 @@
+# Приглашение Айгины и Чингиза
+
+Статический сайт в стиле «Винный шёлк и семейное письмо». HTML, CSS, JavaScript без зависимостей. Шрифты и графика хранятся локально. Предыдущая версия HTML/CSS/JS сохранена в `versions/v1/`.
+
+## Локальный запуск
+
+`npm run dev` — открыть http://localhost:3000.
+
+После правок обновить страницу в браузере.
+
+## Vercel
+
+`npm run build` создаёт папку `dist/`. В проекте есть `vercel.json` с настройками сборки. При импорте репозитория выбрать Framework Preset: Other. Команда сборки — `npm run build`, Output Directory — `dist`. База данных и переменные окружения не нужны.
+
+## Данные
+
+- Дата: 7 февраля 2027. Год пока выбран как ближайший, требуется подтверждение пары. При изменении обновить тексты и атрибуты дат в `index.html`, а также параметры календаря в `app.js`.
+- Telegram: `Aigina_arr`, параметр `telegram` в `app.js`. Кнопка открывает личный чат, сообщения автоматически не отправляются.
+- Адреса и ссылки 2ГИС: в `index.html`.
+- Иллюстрации зданий условные, не являются архитектурными портретами площадок.
+- Публикация на Vercel пока не выполнялась.
+
+## Анимации и обратный отсчёт
+
+Таймер считает до 7 февраля 2027, 14:00 в Башкортостане (UTC+5). После начала показывает «Наш день настал!», после 23:00 — памятную подпись. Расчёт опирается на часы устройства; в скрытой вкладке обновления приостановлены и пересчитываются после возвращения.
+
+Добавлены последовательное появление имён, лёгкое покачивание нагрудника и бүрека, прорисовка нити при чтении программы и приподнимание письма при наведении или фокусе. Бесконечные движения предметов приостанавливаются вне экрана. Настройка `prefers-reduced-motion` отключает декоративные движения.
+
+Бүрек: `assets/burek-reference.png`, подготовлен из фотографии пользователя `i (8).webp` встроенным ImageGen. Сохранены тёмно-зелёная вышитая деталь, натуральный мех и два хвоста; удалены фон и чёрная подставка. Промпт правки: «Isolate this exact Bashkir burek from the supplied photograph. Remove grey background and black display stand. Preserve the tall curved dark green embroidered panel, exact gold and silver embroidery, natural golden fox fur and both long dangling fox-fur tails. Keep colours, silhouette and perspective. Transparent background, no redesign or recoloring; gently complete only cropped tail tips.» Предыдущий вариант `assets/burek.png` сохранён, но больше не используется на странице.
+
+Шрифты Great Vibes, Oranienbaum, Cormorant Garamond и Manrope распространяются по SIL Open Font License; лицензии включены в `assets/`.
+
+## Декоративные материалы версии 2
+
+Созданы встроенным ImageGen; это художественная стилизация, не фотография музейного предмета. Файлы проекта: `assets/wine-silk.png`, `assets/heirloom.png`.
+
+Промпт шёлка: «Photograph only luxurious deep oxblood burgundy silk satin draped softly, very dark rich wine with subtle luminous wine-red folds. Sweeping fluid diagonal folds concentrated on outer edges and bottom, central 60 percent calm dark wine fabric for ivory calligraphic text overlay. Soft chiaroscuro editorial lighting, tactile fine silk weave. No objects, people, text or watermark.»
+
+Промпт украшения: «Isolated traditional southern Bashkir women's breast ornament seltar, front view, transparent background. Broad bib-shaped coral-red beaded textile necklace, semicircular lower edge, antique silver coins with embossed floral patterns, coral bead netting, dangling silver coin chains, two narrow neck straps. Historical Bashkir craftsmanship, rich burgundy beads and aged silver, fine-art still life photography. Single object, no mannequin, person, text or frame.»
+
+Обновление расположения: на странице используется `assets/burek-sticker.png` — самостоятельный стикер в завершении программы дня. Нагрудник снова расположен отдельно по центру. Стикер подготовлен встроенным ImageGen из `burek-reference.png`. Промпт правки: «Preserve the exact Bashkir headdress, green embroidered panel, golden fur and two tails. Turn the photographic cutout into a matte die-cut paper sticker, adding a continuous warm ivory silhouette border and a faint tight contact shadow. Transparent outside the sticker; no redesign, no rectangular background, no text.»
+
+
+## Видеофон и вступительное письмо
+
+`assets/wine-silk-motion.mp4` — бесшовный четырёхсекундный цикл, 720 × 1080, 24 кадра/с, H.264, около 202 КиБ. Получен программной анимацией складок из `wine-silk.png`, без внешнего видеосервиса. Пересоздание при установленном FFmpeg: `node scripts/render-silk.mjs`. Для обычной сборки FFmpeg не нужен.
+
+Видео работает без звука, приостанавливается в скрытой вкладке и вне основных участков с тканью. При системном уменьшении движения, экономии трафика или блокировке автозапуска остаётся статичная фактура.
+
+При первом открытии вкладки показан конверт с печатью: нажатие раскрывает клапан, выдвигает письмо и открывает сайт. Есть пропуск, клавиатурная навигация, Escape и повтор через кнопку внизу. Прямые ссылки на разделы обходят вступление. Без JavaScript содержание доступно сразу.
+
+Утверждённая фраза: «С любовью приглашаем вас на наш никах». В блоке «Родные и близкие» уменьшены шрифты и сокращён текст.
+
+Проверено локально: сборка, открытие и пропуск конверта, повторный показ, мобильный вид 400 × 792 в Яндекс Браузере. На реальном iPhone/Android и после публикации проверка пока не выполнялась.
+
+
+## Музыка
+
+Используется предоставленный пользователем Ed Sheeran — Perfect. Веб-версия `assets/music.m4a` (AAC 128 кбит/с, около 4,1 МиБ), без обрезки композиции. Исходный `ed-sheeran-perfect.mp3` остаётся локально и исключён из Git, дублировать его для сборки не нужно.
+
+Музыка зациклена; сайт пытается включить её сразу. Если браузер запрещает автозапуск со звуком, запуск происходит при первом касании или нажатии клавиши, в том числе при открытии конверта. Кнопка «Музыка» доступна на конверте и на странице. Выключение запоминается на время вкладки. В скрытой вкладке звук приостанавливается. Громкость задана 22%; некоторые мобильные браузеры управляют громкостью только через устройство.
+
+Кнопка сохранения в календарь и генерация ICS удалены; календарь и отсчёт сохранены. Ускоренный видеофон использует локальные волны по двум осям и изменение освещения, вместо общего сдвига изображения. Это программная анимация фактуры.
+
+Проверено: сборка, наличие медиа в `dist`, включение/выключение музыки и сохранение выключенного состояния при повторном открытии конверта в Яндекс Браузере. Проверка на настоящих iPhone/Android пока не выполнялась.
