@@ -2,7 +2,7 @@
 const invitation = {
   year: 2027,
   month: 2,
-  day: 7,
+  day: 5,
   telegram: 'Aigina_arr',
 };
 
