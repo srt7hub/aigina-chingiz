@@ -124,40 +124,74 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
   drawThread();
 }
 
-// Пробуем автозапуск; если браузер блокирует звук, запускаем при первом касании.
+// iOS/WebView: play() вызывается синхронно из click/touchend, без таймера или await.
 const backgroundMusic = document.querySelector('#background-music');
 const musicToggle = document.querySelector('#music-toggle');
+const musicLabel = musicToggle.querySelector('.music-label');
 let musicWanted = true;
+let musicPending = false;
+let musicPlaying = false;
+let musicAttempt = 0;
 try { musicWanted = sessionStorage.getItem('nikah-music') !== 'off'; } catch {}
 backgroundMusic.volume = 0.22;
 musicToggle.hidden = false;
 function updateMusicButton() {
-  const playing = !backgroundMusic.paused && !backgroundMusic.error;
+  const playing = musicPlaying && !backgroundMusic.paused && !backgroundMusic.error;
+  const label = playing ? 'Выключить музыку' : musicPending ? 'Остановить загрузку музыки' : 'Включить музыку';
   musicToggle.classList.toggle('is-playing', playing);
   musicToggle.setAttribute('aria-pressed', String(playing));
-  musicToggle.setAttribute('aria-label', playing ? 'Выключить музыку' : 'Включить музыку');
-  musicToggle.title = playing ? 'Выключить музыку' : 'Включить музыку';
+  musicToggle.setAttribute('aria-label', label);
+  musicToggle.setAttribute('aria-busy', String(musicPending));
+  musicToggle.title = label;
+  musicLabel.textContent = playing ? 'Музыка' : musicPending ? 'Загрузка…' : 'Включить';
 }
 function startMusic() {
-  if (!musicWanted || document.hidden) return;
-  backgroundMusic.play()?.catch(updateMusicButton);
+  if (!musicWanted || document.hidden || (musicPlaying && !backgroundMusic.paused)) return;
+  const attempt = ++musicAttempt;
+  if (backgroundMusic.error) backgroundMusic.load();
+  musicPending = true;
+  updateMusicButton();
+  const failed = () => {
+    if (attempt !== musicAttempt) return;
+    musicPending = false;
+    musicPlaying = false;
+    updateMusicButton();
+  };
+  try { backgroundMusic.play()?.catch(failed); } catch { failed(); }
 }
-for (const event of ['playing', 'pause', 'error']) backgroundMusic.addEventListener(event, updateMusicButton);
+function pauseMusic() {
+  ++musicAttempt;
+  musicPending = false;
+  musicPlaying = false;
+  backgroundMusic.pause();
+  updateMusicButton();
+}
+backgroundMusic.addEventListener('playing', () => {
+  musicPending = false;
+  musicPlaying = true;
+  updateMusicButton();
+});
+for (const event of ['pause', 'error']) backgroundMusic.addEventListener(event, () => {
+  musicPending = false;
+  musicPlaying = false;
+  updateMusicButton();
+});
 musicToggle.addEventListener('click', () => {
-  musicWanted = backgroundMusic.paused;
+  musicWanted = !(musicPending || (musicPlaying && !backgroundMusic.paused));
   try { sessionStorage.setItem('nikah-music', musicWanted ? 'on' : 'off'); } catch {}
   if (musicWanted) startMusic();
-  else backgroundMusic.pause();
+  else pauseMusic();
 });
 function unlockMusic(event) {
   if (event.target.closest?.('#music-toggle')) return;
-  if (event.type === 'keydown' && !['Enter', ' ', 'Tab'].includes(event.key)) return;
+  if (event.type === 'keydown' && !['Enter', ' '].includes(event.key)) return;
   startMusic();
 }
-document.addEventListener('pointerdown', unlockMusic, { passive: true });
+document.addEventListener('click', unlockMusic);
+document.addEventListener('touchend', unlockMusic, { passive: true });
 document.addEventListener('keydown', unlockMusic);
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) backgroundMusic.pause();
+  if (document.hidden) pauseMusic();
   else startMusic();
 });
 startMusic();
@@ -259,8 +293,12 @@ function openEntrance(instant = false) {
     entranceTimer = setTimeout(finishEntrance, 650);
   }, 1250);
 }
-openEnvelope.addEventListener('click', () => openEntrance());
+openEnvelope.addEventListener('click', () => {
+  startMusic();
+  openEntrance();
+});
 skipEntrance.addEventListener('click', () => {
+  startMusic();
   clearTimeout(entranceTimer);
   finishEntrance();
 });

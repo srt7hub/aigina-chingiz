@@ -2,5 +2,10 @@
   "name": "aigina-chingiz-invitation",
   "private": true,
   "version": "1.0.0",
-  "scripts": { "dev": "node server.mjs", "start": "node server.mjs", "build": "node --check app.js && node build.mjs" }
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "build": "node --check app.js && node build.mjs",
+    "test": "node scripts/check-music.mjs"
+  }
 }
