@@ -225,6 +225,8 @@ function showEntrance() {
   entrance.hidden = false;
   entrance.append(musicToggle);
   document.documentElement.classList.add('intro-active');
+  // Сбрасываем прокрутку за закрытой обложкой, до появления содержимого.
+  window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
   pageSurfaces.forEach(el => { el.inert = true; });
   openEnvelope.disabled = false;
   videoVisible = true;
@@ -232,13 +234,13 @@ function showEntrance() {
   openEnvelope.focus({ preventScroll: true });
 }
 function finishEntrance() {
+  window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
   document.body.append(musicToggle);
   entrance.hidden = true;
   entrance.classList.remove('is-opening', 'is-leaving');
   document.documentElement.classList.remove('intro-active', 'intro-opening');
   pageSurfaces.forEach(el => { el.inert = false; });
   try { sessionStorage.setItem('nikah-cover-opened', '1'); } catch { /* Недоступное хранилище не мешает чтению. */ }
-  window.scrollTo({ top: 0, behavior: 'instant' });
   const title = document.querySelector('#names');
   title.tabIndex = -1;
   title.focus({ preventScroll: true });
@@ -248,6 +250,8 @@ function openEntrance(instant = false) {
   if (entranceOpening) return;
   entranceOpening = true;
   if (instant || reducedMotion.matches) { finishEntrance(); return; }
+  // Браузер мог восстановить позицию после загрузки — повторяем перед раскрытием.
+  window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
   document.documentElement.classList.add('intro-opening');
   entrance.classList.add('is-opening');
   entranceTimer = setTimeout(() => {
