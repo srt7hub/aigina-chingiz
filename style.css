@@ -104,3 +104,15 @@ body{isolation:isolate}
 @keyframes music-wave{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
 @media(max-width:640px){.music-toggle{right:15px;bottom:max(15px,env(safe-area-inset-bottom));padding:0 13px;min-height:44px}.music-label{font-size:9px}}
 @media(prefers-reduced-motion:reduce){.music-bars i{animation:none}}
+
+/* Ответ гостя: айвори-конверт с кружевным клапаном и отдельной карточкой. */
+.reply-envelope{max-width:480px;height:auto;margin:60px auto 32px}
+.reply-letter{position:relative;inset:auto;width:88%;margin:0 auto;padding:31px 24px 64px;background:#f8f1e4;transform:rotate(-2deg);box-shadow:0 5px 30px #25041133}
+.reply-letter p{font-size:18px;line-height:1.5}
+.reply-emblem{width:24px;margin-bottom:17px}
+.reply-signature{font-size:32px;margin-top:22px;line-height:1.2}
+.lace-envelope{position:relative;z-index:2;width:100%;margin-top:-40px;transform:rotate(2deg);filter:drop-shadow(0 14px 12px #27030b44);pointer-events:none}
+.lace-envelope>img{width:100%;height:auto}
+.lace-monogram{position:absolute;top:40%;left:50%;transform:translate(-50%,-50%);font:46px/1 var(--script);white-space:nowrap;color:#744353b3;text-shadow:0 1px 0 #fff9ec}
+.lace-monogram i{font-size:.65em;font-style:normal;margin:0 3px}
+@media(max-width:640px){.reply-envelope{max-width:350px;height:auto;margin-top:45px}.reply-letter{width:91%;inset:auto;padding:27px 13px 52px}.reply-letter p{font-size:17px}.reply-emblem{width:23px;margin-bottom:15px}.reply-signature{font-size:30px;margin-top:22px}.lace-envelope{width:106%;margin-left:-3%;margin-top:-31px}.lace-monogram{font-size:38px}}

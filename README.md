@@ -74,3 +74,10 @@
 Промпт печати: «A single antique champagne-gold wax seal, precisely straight on. Subtly irregular scalloped rim, double circular border, engraved botanical sprig, realistic soft studio light, luminous raised edges and darker grooves. Transparent background. No paper, envelope, text, letters or logo.»
 
 При уменьшении движения анимация раскрытия пропускается. Проверены мобильный вид 400 × 792, открытие по печати и повторный показ в браузере. На настоящем телефоне проверка не выполнялась.
+
+
+## Кружевной конверт ответа
+
+Последний блок обновлён: карточка с Telegram выступает над тёплым айвори-конвертом с кружевным краем клапана. Монограмма «А & Ч» наложена текстом. Изображение `assets/ivory-lace-envelope.png` подготовлено встроенным ImageGen с прозрачным фоном. Проверены мобильный вид 400 × 792 и читаемость карточки; кнопка сохраняет адрес `https://t.me/Aigina_arr`.
+
+Промпт: «A single elegant closed warm ivory paper envelope, landscape 1.5:1, straight-on, fully visible. Wide rounded V flap lined with antique ivory cotton lace: scalloped floral lace, tiny woven loops and embroidered flower petals, realistic translucent holes. Thick off-white stationery, soft shadow under lace edge, blank center for monogram added in code. Transparent background, tight contact shadow. No text, letters, wax seal, flowers outside, hands or backdrop.»
