@@ -12,14 +12,14 @@
 </button>
 <video class="silk-video" id="silk-video" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" poster="assets/wine-silk.png"><source data-src="assets/wine-silk-motion.mp4" type="video/mp4"></video>
 <div class="entrance" id="entrance" hidden role="dialog" aria-modal="true" aria-labelledby="entrance-title" aria-describedby="entrance-description">
- <p class="entrance-eyebrow">ЛИЧНОЕ ПРИГЛАШЕНИЕ</p>
- <h2 id="entrance-title" class="entrance-title">Вам письмо</h2>
- <p id="entrance-description" class="entrance-description">От Айгины и Чингиза. С любовью.</p>
- <button class="entrance-envelope" id="open-envelope" type="button" aria-label="Открыть приглашение Айгины и Чингиза">
-  <span class="entry-back"></span><span class="entry-letter"><span class="entry-monogram">А <i>&</i> Ч</span><span>7 февраля 2027</span></span>
-  <span class="entry-front"></span><span class="entry-flap"></span><span class="entry-seal">А<i>&</i>Ч</span>
+ <div class="cover-panel cover-left" aria-hidden="true"></div>
+ <div class="cover-panel cover-right" aria-hidden="true"></div>
+ <h2 id="entrance-title" class="sr-only">Приглашение Айгины и Чингиза</h2>
+ <p id="entrance-description" class="sr-only">Нажмите на золотую печать, чтобы открыть приглашение.</p>
+ <button class="cover-seal" id="open-envelope" type="button" aria-label="Открыть приглашение Айгины и Чингиза">
+  <img src="assets/gold-wax-seal.png" alt="" width="1280" height="1280" fetchpriority="high">
  </button>
- <p class="entrance-hint">Нажмите на печать,<br>чтобы открыть приглашение</p>
+ <p class="entrance-hint">Коснитесь печати,<br>чтобы открыть приглашение</p>
  <button class="entrance-skip" id="skip-entrance" type="button">Сразу к приглашению</button>
 </div>
 <a class="skip-link" href="#invitation">К приглашению</a>
@@ -63,5 +63,5 @@
 </div>
 <section class="rsvp" id="rsvp"><div class="rsvp-intro reveal"><p class="eyebrow">Ваше присутствие — бесценно</p><h2>Будете <span>рядом?</span></h2></div><div class="reply-envelope reveal"><div class="envelope-back"></div><div class="reply-letter"><img src="assets/emblem.svg" alt="" class="reply-emblem"><p>Напишите Айгине в Telegram,<br>сможете ли вы прийти<br>и сколько вас будет.</p><a class="solid-button" id="telegram-link" hidden target="_blank" rel="noopener noreferrer">Я напишу в Telegram <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 3L3 10l7 3 3 7 8-17zM10 13L21 3"/></svg></a><p id="telegram-pending" hidden>Ссылка на Telegram скоро появится</p><span class="handwritten reply-signature">Очень ждём вас!</span></div><div class="envelope-front"></div><div class="wax-seal" aria-hidden="true">А<span>&</span>Ч</div></div><p class="rsvp-farewell reveal">Пусть этот день станет<br>нашим общим тёплым воспоминанием.</p></section>
 </main>
-<footer><span class="footer-names">Айгина и Чингиз</span><span>07 ФЕВРАЛЯ 2027 · БАШКОРТОСТАН</span><button class="replay-invitation" id="replay-invitation" type="button" hidden>Открыть письмо ещё раз</button><a href="#home">К началу</a></footer>
+<footer><span class="footer-names">Айгина и Чингиз</span><span>07 ФЕВРАЛЯ 2027 · БАШКОРТОСТАН</span><button class="replay-invitation" id="replay-invitation" type="button" hidden>Открыть обложку ещё раз</button><a href="#home">К началу</a></footer>
 </body></html>

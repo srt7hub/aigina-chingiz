@@ -221,6 +221,7 @@ function showEntrance() {
   entranceOpening = false;
   clearTimeout(entranceTimer);
   entrance.classList.remove('is-opening', 'is-leaving');
+  document.documentElement.classList.remove('intro-opening');
   entrance.hidden = false;
   entrance.append(musicToggle);
   document.documentElement.classList.add('intro-active');
@@ -234,9 +235,9 @@ function finishEntrance() {
   document.body.append(musicToggle);
   entrance.hidden = true;
   entrance.classList.remove('is-opening', 'is-leaving');
-  document.documentElement.classList.remove('intro-active');
+  document.documentElement.classList.remove('intro-active', 'intro-opening');
   pageSurfaces.forEach(el => { el.inert = false; });
-  try { sessionStorage.setItem('nikah-envelope-opened', '1'); } catch { /* Недоступное хранилище не мешает чтению. */ }
+  try { sessionStorage.setItem('nikah-cover-opened', '1'); } catch { /* Недоступное хранилище не мешает чтению. */ }
   window.scrollTo({ top: 0, behavior: 'instant' });
   const title = document.querySelector('#names');
   title.tabIndex = -1;
@@ -247,6 +248,7 @@ function openEntrance(instant = false) {
   if (entranceOpening) return;
   entranceOpening = true;
   if (instant || reducedMotion.matches) { finishEntrance(); return; }
+  document.documentElement.classList.add('intro-opening');
   entrance.classList.add('is-opening');
   entranceTimer = setTimeout(() => {
     entrance.classList.add('is-leaving');
@@ -270,6 +272,6 @@ entrance.addEventListener('keydown', event => {
 replayInvitation.hidden = false;
 replayInvitation.addEventListener('click', showEntrance);
 let envelopeWasOpened = false;
-try { envelopeWasOpened = sessionStorage.getItem('nikah-envelope-opened') === '1'; } catch {}
+try { envelopeWasOpened = sessionStorage.getItem('nikah-cover-opened') === '1'; } catch {}
 if (!envelopeWasOpened && (!location.hash || location.hash === '#home')) showEntrance();
 else syncSilkVideo();

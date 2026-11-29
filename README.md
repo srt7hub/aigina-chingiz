@@ -41,13 +41,13 @@
 Обновление расположения: на странице используется `assets/burek-sticker.png` — самостоятельный стикер в завершении программы дня. Нагрудник снова расположен отдельно по центру. Стикер подготовлен встроенным ImageGen из `burek-reference.png`. Промпт правки: «Preserve the exact Bashkir headdress, green embroidered panel, golden fur and two tails. Turn the photographic cutout into a matte die-cut paper sticker, adding a continuous warm ivory silhouette border and a faint tight contact shadow. Transparent outside the sticker; no redesign, no rectangular background, no text.»
 
 
-## Видеофон и вступительное письмо
+## Видеофон и вступительная обложка
 
 `assets/wine-silk-motion.mp4` — бесшовный четырёхсекундный цикл, 720 × 1080, 24 кадра/с, H.264, около 202 КиБ. Получен программной анимацией складок из `wine-silk.png`, без внешнего видеосервиса. Пересоздание при установленном FFmpeg: `node scripts/render-silk.mjs`. Для обычной сборки FFmpeg не нужен.
 
 Видео работает без звука, приостанавливается в скрытой вкладке и вне основных участков с тканью. При системном уменьшении движения, экономии трафика или блокировке автозапуска остаётся статичная фактура.
 
-При первом открытии вкладки показан конверт с печатью: нажатие раскрывает клапан, выдвигает письмо и открывает сайт. Есть пропуск, клавиатурная навигация, Escape и повтор через кнопку внизу. Прямые ссылки на разделы обходят вступление. Без JavaScript содержание доступно сразу.
+При первом открытии вкладки показана бордовая обложка с тиснением и золотой печатью: нажатие убирает печать и раскрывает две створки в стороны. Есть пропуск, клавиатурная навигация, Escape и повтор через кнопку внизу. Прямые ссылки на разделы обходят вступление. Без JavaScript содержание доступно сразу.
 
 Утверждённая фраза: «С любовью приглашаем вас на наш никах». В блоке «Родные и близкие» уменьшены шрифты и сокращён текст.
 
@@ -63,3 +63,14 @@
 Кнопка сохранения в календарь и генерация ICS удалены; календарь и отсчёт сохранены. Ускоренный видеофон использует локальные волны по двум осям и изменение освещения, вместо общего сдвига изображения. Это программная анимация фактуры.
 
 Проверено: сборка, наличие медиа в `dist`, включение/выключение музыки и сохранение выключенного состояния при повторном открытии конверта в Яндекс Браузере. Проверка на настоящих iPhone/Android пока не выполнялась.
+
+
+## Обложка по референсу
+
+Новая полноэкранная обложка заменяет небольшой конверт. Бордовая бумага с тиснёными растениями и золотая восковая печать подготовлены встроенным ImageGen. Файлы: `assets/cover-embossed.png`, `assets/gold-wax-seal.png`. Золотая печать имеет прозрачный фон. Цвет бумаги затемнён стилями до основного бургунди сайта.
+
+Промпт фактуры: «Portrait, face-on burgundy embossed paper surface filling every edge. Deep oxblood matte handmade paper. Tone-on-tone debossed botanical motifs, wild grasses, tiny flowers, understated folk ornamental flourishes. Calm central space for a separate seal. Grazing warm light, tactile relief. No seal, gold, text, phone, frame or mockup.»
+
+Промпт печати: «A single antique champagne-gold wax seal, precisely straight on. Subtly irregular scalloped rim, double circular border, engraved botanical sprig, realistic soft studio light, luminous raised edges and darker grooves. Transparent background. No paper, envelope, text, letters or logo.»
+
+При уменьшении движения анимация раскрытия пропускается. Проверены мобильный вид 400 × 792, открытие по печати и повторный показ в браузере. На настоящем телефоне проверка не выполнялась.
