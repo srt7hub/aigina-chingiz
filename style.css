@@ -155,3 +155,41 @@ body{isolation:isolate}
 .heritage-outfit .heritage-alternative{font-size:16px;color:var(--muted);margin:105px auto 0;max-width:340px}
 @media(max-width:640px){.heritage-outfit{padding-top:50px;padding-bottom:42px}.heritage-outfit h3{max-width:255px;padding:0 6px}.sticker-pendant{width:61px;height:68px;left:-19px;top:112px}.sticker-chains{width:91px;height:98px;right:-8px;top:3px}.sticker-earrings{width:66px;height:91px;left:-12px;bottom:38px}.sticker-ring{width:75px;height:82px;right:-9px;bottom:125px}.heritage-outfit .heritage-alternative{font-size:15px;margin-top:98px;max-width:240px}}
 @media(max-width:360px){.heritage-outfit h3{max-width:225px;font-size:28px}.sticker-pendant{width:52px;height:59px;left:-18px;top:107px}.sticker-chains{width:80px;height:87px}.heritage-outfit .heritage-alternative{max-width:220px}}
+
+/* A family print at the beginning of the invitation. */
+.hero{padding-top:155px;padding-bottom:76px;min-height:900px}
+.hero-layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center;gap:55px;max-width:960px;margin:0 auto}
+.hero-heading{min-width:0}
+.hero-layout h1{width:100%;font-size:clamp(116px,12vw,165px);margin:24px auto 16px}
+.hero-layout .name-a{transform:translateX(-20px) rotate(-6deg)}
+.hero-layout .name-c{transform:translateX(18px) rotate(-6deg)}
+.hero-layout .hero-kicker{max-width:340px;font-size:9px;line-height:1.9}
+.hero-layout .hero-ornament{margin:26px 0 22px}
+.childhood-portrait{position:relative;width:100%;max-width:340px;margin:28px auto 0;padding:12px;background:#f4ecde;transform:rotate(3deg);box-shadow:0 20px 45px #16040b55,0 2px 4px #16040b44}
+.childhood-portrait:before{content:'';position:absolute;inset:6px;border:1px solid #99734b40;pointer-events:none}
+.portrait-print{overflow:hidden;aspect-ratio:4/5;background:#d3bf9e}
+.portrait-print img{width:100%;height:100%;object-fit:cover}
+.hero-message{margin-top:43px}
+@media(min-width:1440px){.hero{padding-top:165px;min-height:950px}}
+@media(max-width:800px) and (min-width:641px){.hero-layout{gap:24px;padding:0 30px}.hero-layout h1{font-size:110px}.hero-layout .hero-kicker{font-size:8px}.childhood-portrait{max-width:280px}}
+@media(max-width:640px){
+ .hero{padding:113px 27px 60px;min-height:0}
+ .hero-frame{inset:94px 15px 22px;border-radius:220px 220px 0 0}
+ .hero-layout{display:flex;flex-direction:column;gap:0}
+ .hero-layout .hero-kicker{font-size:7px;max-width:265px;letter-spacing:.13em}
+ .hero-layout .hero-ornament{margin:17px 0 13px;gap:12px}
+ .hero-layout .hero-ornament img{width:70px}
+ .hero-layout h1{font-size:clamp(78px,22vw,102px);line-height:.98;margin:19px auto 23px;width:100%;max-width:330px}
+ .hero-layout .name-and{font-size:32px;line-height:.7;margin:0}
+ .hero-layout .name-a{transform:translateX(-15px) rotate(-6deg)}
+ .hero-layout .name-c{transform:translateX(13px) rotate(-6deg)}
+ .childhood-portrait{max-width:248px;width:82%;padding:9px;margin:12px auto 0;transform:rotate(3deg);box-shadow:0 14px 30px #16040b55,0 2px 4px #16040b44}
+ .childhood-portrait:before{inset:4px}
+ .hero-message{font-size:17px;margin-top:32px}
+ .hero-date{margin-top:23px;gap:11px}
+ .hero-date>span{width:79px;font-size:6px}
+ .hero-date strong{font-size:31px}
+ .open-invitation{margin-top:22px;min-height:57px;gap:14px}
+ .hero-weave{top:210px;bottom:90px}
+}
+@media(max-width:360px){.hero{padding-left:24px;padding-right:24px}.hero-layout h1{font-size:77px}.childhood-portrait{max-width:222px}.hero-date{gap:7px}.hero-date>span{width:74px}}
