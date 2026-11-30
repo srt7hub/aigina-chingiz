@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#c6a575" stroke-width="2.4" stroke-linejoin="miter">
+<path d="M32 3 61 32 32 61 3 32Z M32 23 41 32 32 41 23 32Z"/>
+<path d="M32 3 18 17 26 25 32 19 26 13 M61 32 47 18 39 26 45 32 51 26 M32 61 46 47 38 39 32 45 38 51 M3 32 17 46 25 38 19 32 13 38"/>
+<path d="m3 3 3 3-3 3-3-3zm58 0 3 3-3 3-3-3z" fill="#c6a575" stroke="none"/>
+</svg>

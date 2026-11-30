@@ -19,7 +19,7 @@ for (let day = 1; day <= days; day++) {
   cell.textContent = day;
   if (day === invitation.day) {
     cell.className = 'selected';
-    cell.setAttribute('aria-label', `${day} февраля — наш никах`);
+    cell.setAttribute('aria-label', `${day} февраля — наша свадьба`);
   }
   calendar.append(cell);
 }
@@ -71,7 +71,7 @@ function updateCountdown() {
         }
       }
     });
-    const description = `До никаха: ${value.days} дн., ${value.hours} ч., ${value.minutes} мин.`;
+    const description = `До свадьбы: ${value.days} дн., ${value.hours} ч., ${value.minutes} мин.`;
     document.querySelector('#countdown-status').textContent = description;
   }
   if (!document.hidden) countdownTimer = setTimeout(updateCountdown, 1000 - Date.now() % 1000);
