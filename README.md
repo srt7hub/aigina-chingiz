@@ -110,3 +110,6 @@
 Промпт правки: «Edit the attached silver jewelry product collage into one transparent-background collage of four photographic die-cut stickers. Preserve the recognizable spiral pendant necklace and matching round earrings, ornate curved silver ornament with cascading chains, long chain earrings, and one openwork ring. Arrange loosely in two rows, with narrow warm ivory silhouette borders and faint contact shadows, slight differing rotations. Remove black background, quadrant dividers and source brand marks; no replacement marks, captions, text, rectangular cards or added objects. Keep silver contrast readable on cream paper.»
 
 Изображение загружается лениво, его размеры заданы в HTML. Добавлены подписи «Серьги · Подвески · Кольца», пояснение сокращено. Проверены сборка, тесты музыки и вид композиции при ширине 400 px. Настоящий iPhone для этой правки не проверялся.
+
+
+Размещение по разметке пользователя: большой коллаж и подписи убраны. Четыре небольших декоративных стикера стоят по краям блока — два у заголовка и два возле нижнего текста. Используется исходная композиция как CSS-спрайт, без повторной генерации и изменения файла. Декоративные элементы скрыты от скринридера и не перехватывают нажатия. Расположение проверено в мобильном режиме 400 × 792; текст не перекрывается.
