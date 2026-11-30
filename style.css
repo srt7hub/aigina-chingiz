@@ -131,7 +131,7 @@ body{isolation:isolate}
 .dress-code .section-heading{margin-top:48px;margin-bottom:28px}
 .dress-code h2{font-size:49px}.dress-code h2 span{font-size:1.18em}
 .dress-intro{font:19px/1.65 var(--serif);max-width:490px;margin:0 auto}
-.dress-palette{display:grid;grid-template-columns:repeat(5,1fr);gap:17px;list-style:none;padding:0;max-width:470px;margin:37px auto 42px}
+.dress-palette{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;list-style:none;padding:0;max-width:340px;margin:37px auto 42px}
 .dress-palette li{display:flex;flex-direction:column;align-items:center;gap:13px;font:10px/1.5 var(--sans);color:var(--ink)}
 .dress-swatch{display:block;width:68px;aspect-ratio:1;border-radius:50%;background:radial-gradient(ellipse at 30% 25%,#ffffff27,transparent 70%),var(--swatch);border:1px solid #6c29351c;box-shadow:inset -3px -4px 8px #3104100a}
 .heritage-outfit{max-width:490px;margin:0 auto 48px;padding:29px 25px 0;border-top:1px solid #ad7e6d50}
@@ -193,3 +193,6 @@ body{isolation:isolate}
  .hero-weave{top:210px;bottom:90px}
 }
 @media(max-width:360px){.hero{padding-left:24px;padding-right:24px}.hero-layout h1{font-size:77px}.childhood-portrait{max-width:222px}.hero-date{gap:7px}.hero-date>span{width:74px}}
+
+/* Three dress-code colors from the couple's updated reference. */
+@media(max-width:640px){.dress-palette{max-width:280px;gap:12px}.dress-swatch{width:clamp(52px,15vw,62px)}.dress-palette li{font-size:9px}}

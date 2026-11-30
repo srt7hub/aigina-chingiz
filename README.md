@@ -124,3 +124,6 @@
 Промпт генерации: «Combine both supplied childhood photographs into one natural archival family portrait. Preserve each child's original facial features, expression, hairstyle and age as closely as possible. Boy on the left, girl on the right, retain their original poses. Warm ivory background with restrained burgundy fabric at the edge, ivory childhood clothing and burgundy accents, soft natural light and fine photographic grain. No adult wedding styling, no text, no extra people.» Генеративное объединение не гарантирует побитового сохранения лиц; показанный вариант согласован пользователем перед размещением.
 
 На компьютере фотография находится справа от имён, на телефоне — под именами. Оформлена как бумажный отпечаток с айвори-полями, тонкой рамкой и небольшим наклоном. Размеры изображения заданы заранее, загрузка приоритетная. Проверены сборка и снимки экрана Chromium при 400 × 950 и 1440 × 1000 с отключёнными анимациями. Проверка на настоящем iPhone и публикация этого варианта пока не выполнены.
+
+
+Палитра дресс-кода обновлена по новому фото пары: нежно-голубой `#bccddd`, вишнёвый `#70141e`, кремовый `#f3e8d8`. Это визуально подобранные экранные оттенки по референсу, без заявления точного соответствия Pantone. Пять прежних образцов заменены тремя, сетка и подписи адаптированы под мобильный экран.
