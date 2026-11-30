@@ -101,3 +101,12 @@
 В `#dress-code` добавлены пять подписанных оттенков из предоставленной палитры: кремовый, песочный, пыльная роза, бургунди и винный. Указано пожелание добавить башкирские украшения, вышивку или национальный аксессуар. Пожелание сформулировано мягко, как в запросе пары.
 
 Проверены сборка, регрессия музыки и десктопный/мобильный вид раздела дресс-кода (400 × 792 в браузере). На настоящем телефоне этот вариант ещё не проверялся.
+
+
+## Стикеры украшений в дресс-коде
+
+В блоке «Деталь, которая нас объединяет» добавлена композиция `assets/bashkir-jewelry-stickers.png` с прозрачным фоном, подготовленная встроенным ImageGen из предоставленного `IMG_6751.JPG`. На айвори показаны подвеска с серьгами, ажурное украшение с цепочками, длинные серьги и кольцо. Это наглядные примеры для выбора аксессуара. Исходная фотография не изменена.
+
+Промпт правки: «Edit the attached silver jewelry product collage into one transparent-background collage of four photographic die-cut stickers. Preserve the recognizable spiral pendant necklace and matching round earrings, ornate curved silver ornament with cascading chains, long chain earrings, and one openwork ring. Arrange loosely in two rows, with narrow warm ivory silhouette borders and faint contact shadows, slight differing rotations. Remove black background, quadrant dividers and source brand marks; no replacement marks, captions, text, rectangular cards or added objects. Keep silver contrast readable on cream paper.»
+
+Изображение загружается лениво, его размеры заданы в HTML. Добавлены подписи «Серьги · Подвески · Кольца», пояснение сокращено. Проверены сборка, тесты музыки и вид композиции при ширине 400 px. Настоящий iPhone для этой правки не проверялся.
