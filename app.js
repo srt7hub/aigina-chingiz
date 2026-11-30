@@ -1,9 +1,8 @@
-// Параметры календаря и контакта. При изменении даты обновите также тексты index.html.
+// Параметры календаря. При изменении даты обновите также тексты index.html.
 const invitation = {
   year: 2027,
   month: 2,
   day: 5,
-  telegram: 'Aigina_arr',
 };
 
 const calendar = document.querySelector('.calendar-days');
@@ -22,13 +21,6 @@ for (let day = 1; day <= days; day++) {
     cell.setAttribute('aria-label', `${day} февраля — наша свадьба`);
   }
   calendar.append(cell);
-}
-
-const telegramLink = document.querySelector('#telegram-link');
-if (invitation.telegram) {
-  telegramLink.href = `https://t.me/${invitation.telegram}`;
-  telegramLink.hidden = false;
-  document.querySelector('#telegram-pending').hidden = true;
 }
 
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
