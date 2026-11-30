@@ -144,14 +144,14 @@ body{isolation:isolate}
 .hero-ornament img{width:112px;filter:brightness(0) invert(.9) sepia(.3)}
 @media(max-width:640px){.hero-ornament img{width:88px}.hero-ornament{margin-top:22px;margin-bottom:18px}}
 
-/* Маленькие украшения по краям блока, без коллажа и подписей. */
-.heritage-outfit{position:relative;padding-top:44px;padding-bottom:65px}
+/* Украшения обрамляют текст, без подписей и наложений на строки. */
+.heritage-outfit{position:relative;padding-top:50px;padding-bottom:44px}
 .jewelry-accents{pointer-events:none}
-.jewelry-sticker{position:absolute;display:block;background-image:url('assets/bashkir-jewelry-stickers.png');background-size:200% 200%;background-repeat:no-repeat;pointer-events:none;filter:drop-shadow(1px 2px 2px #3e172019)}
-.sticker-pendant{width:49px;height:54px;left:-15px;top:105px;background-position:0 0;transform:rotate(-14deg)}
-.sticker-chains{width:77px;height:83px;right:-3px;top:3px;background-position:100% 0;transform:rotate(13deg)}
-.sticker-earrings{width:51px;height:69px;left:-4px;bottom:0;background-position:0 100%;transform:rotate(12deg)}
-.sticker-ring{width:59px;height:64px;right:-8px;bottom:122px;background-position:100% 100%;transform:rotate(-14deg)}
-.heritage-outfit .heritage-alternative{font-size:16px;color:var(--muted);margin-top:66px}
-@media(max-width:640px){.heritage-outfit{padding-top:43px;padding-bottom:64px}.heritage-outfit h3{max-width:255px;padding:0 6px}.sticker-pendant{width:37px;height:43px;left:-12px;top:110px}.sticker-chains{width:60px;height:65px;right:-4px;top:12px}.sticker-earrings{width:43px;height:59px;left:0;bottom:0}.sticker-ring{width:48px;height:53px;right:-9px;bottom:113px}.heritage-outfit .heritage-alternative{font-size:15px;margin-top:67px}}
-@media(max-width:360px){.heritage-outfit h3{max-width:225px;font-size:28px}.sticker-pendant{width:31px;height:37px;left:-12px}}
+.jewelry-sticker{position:absolute;display:block;background-image:url('assets/bashkir-jewelry-stickers.png');background-size:200% 200%;background-repeat:no-repeat;pointer-events:none;filter:drop-shadow(1px 3px 3px #3e172020)}
+.sticker-pendant{width:78px;height:85px;left:-24px;top:76px;background-position:0 0;transform:rotate(-11deg)}
+.sticker-chains{width:112px;height:120px;right:-7px;top:0;background-position:100% 0;transform:rotate(10deg)}
+.sticker-earrings{width:79px;height:108px;left:-12px;bottom:40px;background-position:0 100%;transform:rotate(9deg)}
+.sticker-ring{width:91px;height:98px;right:-9px;bottom:127px;background-position:100% 100%;transform:rotate(-12deg)}
+.heritage-outfit .heritage-alternative{font-size:16px;color:var(--muted);margin:105px auto 0;max-width:340px}
+@media(max-width:640px){.heritage-outfit{padding-top:50px;padding-bottom:42px}.heritage-outfit h3{max-width:255px;padding:0 6px}.sticker-pendant{width:61px;height:68px;left:-19px;top:112px}.sticker-chains{width:91px;height:98px;right:-8px;top:3px}.sticker-earrings{width:66px;height:91px;left:-12px;bottom:38px}.sticker-ring{width:75px;height:82px;right:-9px;bottom:125px}.heritage-outfit .heritage-alternative{font-size:15px;margin-top:98px;max-width:240px}}
+@media(max-width:360px){.heritage-outfit h3{max-width:225px;font-size:28px}.sticker-pendant{width:52px;height:59px;left:-18px;top:107px}.sticker-chains{width:80px;height:87px}.heritage-outfit .heritage-alternative{max-width:220px}}
