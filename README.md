@@ -127,3 +127,10 @@
 
 
 Палитра дресс-кода обновлена по новому фото пары: нежно-голубой `#bccddd`, вишнёвый `#70141e`, кремовый `#f3e8d8`. Это визуально подобранные экранные оттенки по референсу, без заявления точного соответствия Pantone. Пять прежних образцов заменены тремя, сетка и подписи адаптированы под мобильный экран.
+
+
+## Перестановка детей и новая музыка — 2 декабря 2026
+
+На первом экране подключён `assets/childhood-portrait-v2.webp`: девочка слева, мальчик справа. Новый вариант выполнен встроенным ImageGen по одобренному портрету, затем уменьшен до 960 × 1200 и сохранён как WebP (около 95 КБ). Предыдущий файл сохранён. Промпт: «Swap only the positions of the existing children: girl on the LEFT, boy on the RIGHT. Preserve original facial identities, expressions, hair, age, individual poses and hands, proportions, clothing, ivory wall, burgundy curtain on the RIGHT edge, light, grain, crop and portrait aspect ratio. Do not mirror faces or reinterpret the photograph; reconstruct only occluded areas required for the swap. No text or new objects.» Генеративная правка может менять мелкие детали; точное пиксельное сохранение лиц не гарантируется.
+
+Вместо прежней песни подключён `assets/khan-kyzy.m4a`, подготовленный из предоставленного пользователем `YUnir_Saginbaev_Zaliya_Ganiatullina_KHAN_KYZY_Sadykov_63077645.mp3`. AAC-LC, 128 кбит/с, 44,1 кГц, стерео, 3:50, около 3,74 МБ; контейнер с faststart. Исходный MP3 остаётся локально и исключён из Git. Управление музыкой и запуск по нажатию обложки сохранены. Сборка, декодирование AAC и тесты логики музыки проверены; настоящий iPhone не проверялся. Эта правка пока локальная.
