@@ -197,5 +197,7 @@ body{isolation:isolate}
 /* Three dress-code colors from the couple's updated reference. */
 @media(max-width:640px){.dress-palette{max-width:280px;gap:12px}.dress-swatch{width:clamp(52px,15vw,62px)}.dress-palette li{font-size:9px}}
 
-/* A quiet clarification after the gift wishes. */
-.wishes-grid .alcohol-note{font:12px/1.65 var(--sans);color:var(--muted);margin-top:18px}
+/* A shared note below the two guest wishes. */
+.wishes-grid{row-gap:48px}
+.wish-alcohol-free{grid-column:1/-1;max-width:440px;justify-self:center}
+@media(max-width:640px){.wish-alcohol-free{margin-left:auto;margin-right:auto}}
